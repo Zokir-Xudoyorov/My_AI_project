@@ -1,1 +1,1 @@
-# My_AI_project
+#11-amaliy mashg'ulot uchun
